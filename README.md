@@ -106,6 +106,7 @@ Java and Bedrock players can use the same room. Java players receive inventory m
 | `/vcmc:groups leave` | Leave the current group |
 | `/vcmc:groups list` | List groups |
 | `/vcmc:groups delete [group_or_name]` | Delete a group you own |
+| `/vcmc:sound <1-15\|stop>` | Play one of your VCMC app sound effects through your mic; `stop` or `0` stops it (app 2.3.7+ on Android or Windows) |
 
 ## Administrator Commands
 

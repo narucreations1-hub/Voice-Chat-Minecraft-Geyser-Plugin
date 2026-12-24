@@ -1,4 +1,4 @@
-# VCMC Java/Geyser Plugin 2.2.2
+# VCMC Java/Geyser Plugin 3.0.0
 
 <div align="center">
 
@@ -8,11 +8,18 @@
 
 [Download VCMC](https://antoic.com/app.html) · [Documentation](https://antoic.com/docs/vcmc.html) · [Changelog](https://antoic.com/changelog/vcmc/) · [Discord](https://discord.gg/HA5gKcpsaq)
 
-[![Version](https://img.shields.io/badge/VCMC-2.2.2-5865F2)](../../releases/latest)
+[![Version](https://img.shields.io/badge/VCMC-3.0.0-5865F2)](../../releases/latest)
 [![API](https://img.shields.io/badge/Paper_API-1.20%2B-DBA53A)](https://papermc.io/)
 [![Geyser](https://img.shields.io/badge/Geyser-Compatible-2D88C9)](https://geysermc.org/)
 
 </div>
+
+## Download
+
+- **[Latest plugin .jar](../../releases/latest)** (Java servers, with or without Geyser)
+- Bedrock server without Java? Use the [VCMC Addon for servers](https://github.com/narucreations1-hub/Voice-Chat-Minecraft-Bedrock-VCMC-Addon/releases/latest/download/VCMC-SERVER.zip) instead.
+
+> GitHub's green **Code > Download ZIP** button only downloads this page, not the plugin.
 
 ## What This Plugin Does
 
@@ -29,13 +36,13 @@ It supports:
 
 VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice Chat bridge. With that bridge enabled, VCMC app and web users can speak with players using the native SVC mod. The managed relay default is `https://ws.antoic.com:8443`.
 
-## Changes in 2.2.2
+## Changes in 3.0.0
 
-- Restore bidirectional browser audio with Simple Voice Chat, including browser PCM format conversion.
-- Apply the correct proximity distance per listener and fade app audio smoothly to silence at the range boundary.
-- Preserve SVC group and addon routing, cancellation, and audio modifications in the bridge.
-- Keep native SVC icons for players using its mod and server resource-pack icons for Java players without it.
-- Production build processed with ProGuard; 133 Java tests and 10 integration contract checks passed. Web-to-SVC audio and proximity were also checked in a live Java/Bedrock session.
+- Verify by tapping the number you see in the VCMC app (app 3.0 or newer). The `/vcmc:verify` command still works.
+- Publish your server in the new VCMC server list with `/vcmc:publish`.
+- The command book is no longer handed out by default. Players can use `/vcmc:book`, or you can set `give-command-book: true`.
+- The app shows player names exactly as they are in Minecraft.
+- New icons, and lighter on servers with many players.
 
 ## Requirements
 
@@ -64,13 +71,12 @@ The plugin creates its protected room automatically. Players never need to know 
 
 1. Open the VCMC app and add the server.
 2. Join the Minecraft server.
-3. Copy `/vcmc:verify "<code>"` from VCMC.
-4. Paste it in Minecraft chat.
-5. After verification, the same device reconnects automatically on later visits.
+3. Minecraft shows three numbers: tap the one you see in VCMC. You can also copy `/vcmc:verify "<code>"` from the app and paste it in chat.
+4. After verification, the same device reconnects automatically on later visits.
 
 Java and Bedrock players can use the same room. Java players receive inventory menus; Bedrock players connected through Geyser receive native forms.
 
-## VCMC 2.2.1 Features
+## Features
 
 - Distance and spatial voice data
 - Custom-dimension support
@@ -89,8 +95,8 @@ Java and Bedrock players can use the same room. Java players receive inventory m
 - Compatibility with older VCMC clients through the legacy protocol
 - Simple Voice Chat group interoperability with password validation
 - Speaking-only native nametag microphone indicators
-- Localized starter command books and `/vcmc:book`
-- Korean interface and command-book translations
+- Localized command books: ask for one with `/vcmc:book`
+- Public server list in the VCMC app
 
 ## Player Commands
 
@@ -115,6 +121,7 @@ These commands require `vcmc.admin`, which defaults to server operators.
 | Command | Description |
 |---|---|
 | `/vcmc:admin` | Open the administration menu |
+| `/vcmc:publish "<code>"` | Add your server to the VCMC server list, with the code from the app |
 | `/vcmc:mute <player\|selector> <true\|false>` | Force or restore a player's microphone |
 | `/vcmc:groups-settings <group> <global\|external\|environmental> <true\|false>` | Change group routing |
 | `/vcmc:groups-admin create <group 1-255>` | Create an administrative group |
@@ -155,7 +162,7 @@ rp-port: 25580
 rp-host: ""
 
 settings:
-  starter-books: true
+  give-command-book: false
   nametag-mic-only-while-speaking: true
 ```
 

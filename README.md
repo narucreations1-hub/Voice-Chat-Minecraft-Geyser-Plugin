@@ -1,4 +1,4 @@
-# VCMC Java/Geyser Plugin 3.0.3
+# VCMC Java/Geyser Plugin 3.0.4
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 [Download VCMC](https://antoic.com/app.html) · [Documentation](https://antoic.com/docs/vcmc.html) · [Changelog](https://antoic.com/changelog/vcmc/) · [Discord](https://discord.gg/HA5gKcpsaq)
 
-[![Version](https://img.shields.io/badge/VCMC-3.0.3-5865F2)](../../releases/latest)
+[![Version](https://img.shields.io/badge/VCMC-3.0.4-5865F2)](../../releases/latest)
 [![API](https://img.shields.io/badge/Paper_API-1.20%2B-DBA53A)](https://papermc.io/)
 [![Geyser](https://img.shields.io/badge/Geyser-Compatible-2D88C9)](https://geysermc.org/)
 
@@ -34,7 +34,17 @@ It supports:
 - Optional PlaceholderAPI integration
 - The VCMC Java resource pack and voice-state icons
 
-VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice Chat bridge. With that bridge enabled, VCMC app and web users can speak with players using the native SVC mod. The managed relay default is `https://ws.antoic.com:8443`.
+VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice Chat bridge. With that bridge enabled, VCMC app users can speak with players using the native SVC mod. The managed relay default is `https://ws.antoic.com:8443`.
+
+## Changes in 3.0.4
+
+For servers that also have Simple Voice Chat:
+
+- The VCMC app now sends its voice straight to your server, through the same UDP port Simple Voice Chat already uses. You don't need to open another port.
+- If someone's app can't reach that port, they still talk phone to phone with the other VCMC app users nearby, but they won't hear players who use the Simple Voice Chat mod.
+- The voice of VCMC app users no longer goes through VCMC's own servers. Because of this, people who use VCMC in a web browser can talk with VCMC app users, but not with players who use the Simple Voice Chat mod.
+
+If your server has Simple Voice Chat installed, we recommend this update. For everyone else it is optional.
 
 ## Changes in 3.0.3
 
@@ -75,7 +85,7 @@ Optional integrations:
 
 - **Geyser + Floodgate:** Bedrock cross-play and native Bedrock forms
 - **PlaceholderAPI:** voice state, level, mute, and megaphone placeholders
-- **Simple Voice Chat 2.6.x:** native SVC interoperability, tested with 2.6.21. The bridge validates its adapter on startup; SVC 2.5.x is not supported by this adapter.
+- **Simple Voice Chat 2.6.x:** native SVC interoperability, tested with 2.6.21. Keep its UDP port open (24454 by default): the VCMC app uses that same port. The bridge validates its adapter on startup; SVC 2.5.x is not supported by this adapter.
 
 ## Installation
 

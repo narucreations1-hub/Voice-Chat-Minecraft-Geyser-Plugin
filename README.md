@@ -1,4 +1,4 @@
-# VCMC Java/Geyser Plugin 3.0.1
+# VCMC Java/Geyser Plugin 3.0.2
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 [Download VCMC](https://antoic.com/app.html) · [Documentation](https://antoic.com/docs/vcmc.html) · [Changelog](https://antoic.com/changelog/vcmc/) · [Discord](https://discord.gg/HA5gKcpsaq)
 
-[![Version](https://img.shields.io/badge/VCMC-3.0.1-5865F2)](../../releases/latest)
+[![Version](https://img.shields.io/badge/VCMC-3.0.2-5865F2)](../../releases/latest)
 [![API](https://img.shields.io/badge/Paper_API-1.20%2B-DBA53A)](https://papermc.io/)
 [![Geyser](https://img.shields.io/badge/Geyser-Compatible-2D88C9)](https://geysermc.org/)
 
@@ -35,6 +35,13 @@ It supports:
 - The VCMC Java resource pack and voice-state icons
 
 VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice Chat bridge. With that bridge enabled, VCMC app and web users can speak with players using the native SVC mod. The managed relay default is `https://ws.antoic.com:8443`.
+
+## Changes in 3.0.2
+
+- Works on Paper 26.2 and 26.3.
+- Fixed name icons changing when someone with the same name joined or left (for example, your Java account and your Bedrock account).
+- Bedrock players now show their voice icon in the Java player list too, and the icons there have the right size.
+- Bedrock players are recognized on servers that use Geyser without Floodgate.
 
 ## Changes in 3.0.1
 

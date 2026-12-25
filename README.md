@@ -38,6 +38,14 @@ VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice C
 
 ## Changes in 3.0.3
 
+- Fixed: on some servers that also have Simple Voice Chat, players using the VCMC app could not hear each other. It depended on the order in which the server started its plugins.
+- If the server's voice route is not available, the apps now connect directly to each other instead of staying silent.
+- Fixed the "Connecting you to voice chat..." message staying on screen when you verify again while already connected.
+
+If your server has Simple Voice Chat installed, we recommend this update. For everyone else it is optional.
+
+## Changes in 3.0.2
+
 - Works on Paper 26.2 and 26.3.
 - Fixed name icons changing when someone with the same name joined or left (for example, your Java account and your Bedrock account).
 - Bedrock players now show their voice icon in the Java player list too, and the icons there have the right size.

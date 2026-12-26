@@ -1,4 +1,4 @@
-# VCMC Java/Geyser Plugin 3.0.4
+# VCMC Java/Geyser Plugin 3.0.5
 
 <div align="center">
 
@@ -8,7 +8,7 @@
 
 [Download VCMC](https://antoic.com/app.html) · [Documentation](https://antoic.com/docs/vcmc.html) · [Changelog](https://antoic.com/changelog/vcmc/) · [Discord](https://discord.gg/HA5gKcpsaq)
 
-[![Version](https://img.shields.io/badge/VCMC-3.0.4-5865F2)](../../releases/latest)
+[![Version](https://img.shields.io/badge/VCMC-3.0.5-5865F2)](../../releases/latest)
 [![API](https://img.shields.io/badge/Paper_API-1.20%2B-DBA53A)](https://papermc.io/)
 [![Geyser](https://img.shields.io/badge/Geyser-Compatible-2D88C9)](https://geysermc.org/)
 
@@ -35,6 +35,13 @@ It supports:
 - The VCMC Java resource pack and voice-state icons
 
 VCMC supports direct server voice, P2P/SFU voice, and an optional Simple Voice Chat bridge. With that bridge enabled, VCMC app users can speak with players using the native SVC mod. The managed relay default is `https://ws.antoic.com:8443`.
+
+## Changes in 3.0.5
+
+- Arabic menus and messages are readable again for Bedrock players on Minecraft 26.70 and newer. Players on older versions still see them correctly.
+- Clearer message when someone uses a code from a different room.
+
+You only need this update if someone plays with Minecraft in Arabic. For everyone else it is optional.
 
 ## Changes in 3.0.4
 
